@@ -1,5 +1,5 @@
 {
-  "release": "314ff911467fdb503c004c3c508fcb7915a45db9",
+  "release": "de485052a6e64e7763eea345073fcde8ea323f64",
   "documents": {
     "e069d506de66af10b862304e590b0a788a9763d90d3a1f41c08b54c2743eb3a8": {
       "file": "docs/_not-found/index.html",
@@ -524,6 +524,102 @@
     "cf7a34db7a186c237c3ac0bc148b6bc6caab23e157d79a72ccb0c511ae5fa2f2": {
       "file": "docs/unsw/index.html",
       "policy": "default-src 'none'; script-src 'self' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-rNbqanxKLnG/ojBd+WMXn6jR227t/0M0UzdtQIxYr7U='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "7aa4f433128a8b973a1f248b1c89df41104975f3ce037f7dab7378094347abb9": {
+      "file": "docs/_not-found/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-VC7+TtWC6hs1+Ze4RFyatNwu4Z/tJDhP9woFCRnuu8Q='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "8983928b4ef86ab4e09862a9ca93f276c7bdcaa047233f6ea12953bd77d44bb4": {
+      "file": "docs/compare/flashlock-vs-ankiblock/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-UtTtrclFLieZ6MBanq6NKuBhYkMYNfG2Gt/IyaBZWJ0=' 'sha256-6UfocIDt7wk9Oz556l1ECOMSWpiNDcae8pJEtCknBAc=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-5zEBEgg5CLmA4RJ6CiIjXDisy9vn8JoegFaeZ9iWVR4='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "1ccf6c48c719d9baa12e5e8ffce6c665b4a732a4de4c607f7bd7e53b7e769464": {
+      "file": "docs/compare/flashlock-vs-appblock/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-vs+fjleG5O2ZH81F6XvzOoc8w7FXMBASo88bRlXpXCQ=' 'sha256-5pvs8p5lDEAsrHsB+aIfVnG84yePOY9JHP3y/j2gECU=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-UNUs2gAHMrDzYsiwRGO1AalTBajo3bkdXOw98HSXZ/o='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "aa394adebc6f622e8e323aba309078a5ba3ce9bb974a5a41d6ea7df41eb2dd56": {
+      "file": "docs/compare/flashlock-vs-forest/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-OV2ePoE/LPRzy1y2GV31+d0XKlPkB0SVHZNXf/O9cjA=' 'sha256-GlAbUHO5drUsR3uq0l0ZCuEehW+KzQC53GYZrf85ZJU=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-xTURyVJrjO3cNSAXsfLmVGGzoj4uce0E8NwnTthTHw0='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "0725526ddef13fa65b9154613f7fe803077d0092e9cfae497dca14df01647dbc": {
+      "file": "docs/compare/flashlock-vs-freedom/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-8X9ksHBlyT/2UDVmDEiyRSpNeqDg5tqGS/77IX76r5g=' 'sha256-q29c6UsuzZK7+NF05aB+f0FvSrPjgBvdPota0oMvAjo=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-wzHIyO13EsfzUAzS71ysK3YdDU6noNGDa2fuc+lA0yU='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "8532cd0e94c757f1d1497a00674b384b33be90a78f35804d93e3a0df6387593e": {
+      "file": "docs/compare/flashlock-vs-one-sec/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-yn9nUZjOLep268L93mSa7yA5ObuNt2yflabM6vn86ag=' 'sha256-9s7/wJLx3AiZ0OKtQgdv0GBOIB9QZx4H8PrSpWKsWIY=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-THPt66vT86QMw0g4uAID43ooLC4NaAZxFz3Bv+m6540='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "9830b5cd1ddf4c65e4c6e3a291b326ece72d82447096eed08aaab7c3f426dbc0": {
+      "file": "docs/compare/flashlock-vs-stay-focused/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-YUOB9XBHqmPC/mlHItthwvvW6JAecenKHCGMXPTG++I=' 'sha256-c7IbnG7jxxbNjWB5/+Tfv+HIA2MSEaXFiRKsobwoWpY=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-w0CmSz6ShscF4HvZe5c/DRtgxKwx5szGAqAdoTAZnt4='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "3b00223021670d0cd64c4202371385d82d6d73755e26e2d983cf84ec64568ef7": {
+      "file": "docs/compare/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-l30IrKq28rdxTJtlumQLVOaXpvWaf+vi7OZiM0uBWH4=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-gXOShm6AfGxeVq5AusPrCKEUfcUK/ho8xKMneph2yvs='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "9ed6d80b4364c452b23c47a2950d3483cc59944e7068bfe1f4a87572519c1e42": {
+      "file": "docs/cookies/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-Jg+91RlJ8CzcGhiWOLPOgKL8QN4OdDUtJDy46Ca5t3Q=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-1YHbXUdtcN4M3yOPOVbuEGeNYAlkmPm5N/EBlTaevtA='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "7eb32d591ca71a3eaf86f0ba4d62e5b6e6ff2594498de43931702364f68ee4f2": {
+      "file": "docs/guides/anatomy-active-recall/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-3Cd4w4uScNp1HrPcpxrUe9y54JL0ujHw+S+dBM6YCyk=' 'sha256-6evfuUkovzyi74tncAmIJZZ7AAZRYf9OuWTIhJfHMDE=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-CqGm60u8YZF+BBCU0kRWRQKFoPDrrDh1t4BhvxhMwA8='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "d8cefe7e9dd18d1c00abb0e88955fd877acd13fc2e7a43cdfd05446c1c292e0a": {
+      "file": "docs/guides/how-to-stick-with-study-habits/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-QfAiga4XVZ+PyZkQvaL02gil+bD0MJWif2dglbOUjMk=' 'sha256-XurpV38bxG+46CkU2DpbzN5bFA/DqR3Vyrb4d0+wkvY=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-8V0KkWca7q7X3vqsVIe4ZDViJ6IyLsILok4SoFEZewY='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "7fa614294e4e8905e10d7f0eaabef03bcae608be0fad7421ae5097c77827c142": {
+      "file": "docs/guides/import-anki-decks/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-y50aNUN79zd+SBNWezzqQnZf0qbD67r2e1Bvuh1RvgQ=' 'sha256-GvG4HiPq7Mt8d7aFyalJeExFSkro1rmM/rqNHj3hZBk=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-bSyHXU9mS4d9yYEndl/m7smvD6atp9lDYW9VMqpmk+k='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "f88e57944c66fc6f32acc5b876e2e5a207d1bad4df6b64ef252f102ee10f70ea": {
+      "file": "docs/guides/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-o9A46devZ/uMwP429efd1taLIY+68vJfdOT6j+/e3Nk=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-tT2rs7uZF64CgtCYlntbhHdp/bxFu1qEB7tmu84106s='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "59b188a6e8a67e058786022151453da251098abb622df2fcc5ac4fb12cdf9fee": {
+      "file": "docs/guides/instagram-addiction-study/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-phcBXt8Nk1cu98Heo8lltfcCJuttsNfLwY3+OaAn0Z4=' 'sha256-L8E/uqHC5DqlCVJJQxbW6pwyrCE2ihL6V+0VnmOigrs=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-D+euT9LHStHdGna1G8EWJ5iFoeha38KzR/Vc3+Rv6mY='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "dbf501309e7fdc7d05cafed678963ab14f0c7d99e29096830774fb2642735fa9": {
+      "file": "docs/guides/krebs-cycle/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-9shsNM9SfBVK83B6EFgQvdiyX7YhxRkY0ShZ33fwoas=' 'sha256-Wnbm/BRGyXFgTtj+BdC0lIUp0p/Ubc2MlyHtrmwTjso=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-wPJCCiK+JE0mMkbLY+h0FsI6SYM01rc6uMAfQvBGNcE='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "fe9f549a48fee0f649701f72cfe9270da1431200bf58c1d613391cf239661067": {
+      "file": "docs/guides/physics-formula-flashcards/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-CZ1SdBv3goAmS+eY0rBid/hD06IO9/v0grfxzSQzhzE=' 'sha256-duHFWiq84lK33ghoH+HZckDdd7Z1sPx0usavaiETyaE=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-oZSXBur7CFdxBfZOixCsCgZl3SqxwruUwPr506jRbC4='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "6c691dfff254b411aa306398cbc84a6c6ce4e7a50c17636470ebfaa4820529e2": {
+      "file": "docs/guides/study-before-scrolling/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-iBlN6oAFa7c9plscsDKRRJyLR0UeRw+usjZM2Iupcgw=' 'sha256-2ikXgu2MRXwWKvBZHHWdlo/ZyPluZkCORLgyJ0tQUaw=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-xRvKN2SgBgdj7q/umLLaDiOnkylzLoYXDetdQSHiBYA='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "52fc02990af88d5db2b9735c6978132f6eeabad6f2bdd759139fcc940822ed26": {
+      "file": "docs/guides/too-addicted-to-phone-to-study/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-FFiDjvadWkuS8TW17lPNTYMMeOLmP7XyrY599yQY35M=' 'sha256-T2Ke40+aihpLdIBEWw4fhM+XNl4nQOAGoajDLnaQhrc=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-0rDO1Gs+ZvCi0brYHvdiNm863VXQC47EYmkDF7sAkxU='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "1c4b996109577594f7c8782b95ae5d1d568d3c4b1b262a6a0747ca9fc7134ba8": {
+      "file": "docs/guides/top-android-study-focus-apps/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-1Qv31n8gahp/mF+zn3LUo8C/VwrC0NuIIoYXeknCHmQ=' 'sha256-Ofy5CTtzvmoItoCVx1moVFFF1+GtBe8Aa5fKb4VhFz4=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-OI31+uidYn5/rXik8UauqKbGZOohCclEwRwV6qJt04o='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "5d00bbc5e3ccf8dc1df06726240e220abace3f4d2177a97423e84490a1bbe32a": {
+      "file": "docs/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-/JdK56AA9jUp3M4s5BtI7Fa7ia7THY6BFAO2OVwXgHY=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-MJcEqyj8k0y7C/yYkjPcmFq/t8GNdrMVzhHETN6/BBQ='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "0ca6ad0b5cf7f6f4803fe6848b7ab1243ce42b903e3b0fcd7da677ed92e5b180": {
+      "file": "docs/medical/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-mbxAr1XNTNinppnqyVWR/Krn0ONFVwjBLusE/+sCSpw=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-eOhkUAO3cw1Nh9wRrBb0HoQDd0A2QDWqlzxSCdma6yc='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "1fc0c2c37ef90e063550de985c5b01fda17806efb12b0602e364b3271c93326f": {
+      "file": "docs/privacy/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-c8UUd8K2F+2dP6xTZufMEUTY1/b/kHTzqcwfQQv4vq0=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-zEGZteSMWExftBjyrc6yK92EJvijNFGpXCs9T/3e8Vw='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "a233960a1280bd71a4a1fe5ee5af7a70e4fb992e3442b657a539f672cc8c2b98": {
+      "file": "docs/terms/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-qdVnrWW5jZyMb700N3uE9weZJTfUVcxML95rA+HHAPI=' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-86kE0xMU1JvxiTJWbgA3LN+HLi8AerqHo/iyGIxF0Y8='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    "a7779bccd04aa42b7bc331ae0830a011edf7e363c66e536a916c1cbfefaa6c03": {
+      "file": "docs/unsw/index.html",
+      "policy": "default-src 'none'; script-src 'self' 'sha256-k+a8cMvD4Dot3YzYdfhPn34ru1upIApf284+Y9y5SRU=' 'sha256-OBTN3RiyCV4Bq7dFqZ5a2pAXjnCcCYeTJMO2I/LYKeo=' 'sha256-PCQhqvLHZAg9WWw1/L2H1B6iLepP9ZuO/pn5YLSYdeE='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
     }
   },
   "previousRelease": "02d6336d8a532203bf428f9709c771f381bc12cd"
